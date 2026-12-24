@@ -1,0 +1,10 @@
+/* Tailwind·디자인 토큰은 "Tailwind 토큰·Pretendard" 작업에서 채워요 */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
