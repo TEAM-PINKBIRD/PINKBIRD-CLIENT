@@ -50,7 +50,7 @@ src/
 
 - 기본 브랜치 `dev`, 배포 브랜치 `main`
 - 브랜치명 `타입/작업명/#이슈번호` (예: `feat/login-page/#12`)
-- 커밋 메시지 `타입: 제목 (#이슈번호)` (예: `feat: 로그인 페이지 UI 구현 (#12)`)
+- 커밋 메시지 `타입: 제목` (예: `feat: 로그인 페이지 UI 구현`)
 - 이슈와 PR 제목 `[Feat] 로그인 페이지 UI 구현`
 - PR 본문에 `closes #12`를 작성합니다.
 - 작업 브랜치 → `dev`는 Rebase merge, `dev` → `main`은 Merge commit으로 병합합니다.
